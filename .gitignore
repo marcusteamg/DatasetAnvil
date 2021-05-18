@@ -1,0 +1,11 @@
+# Library cruft
+*.log
+.DS_Store
+.idea/
+# Data shards
+*.tmp
+data/cache/
+# AGENTS instructions
+AGENTS.md
+# Python bytecode
+__pycache__/
