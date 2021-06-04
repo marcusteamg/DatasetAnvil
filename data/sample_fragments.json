@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Marble Market",
+    "mood": "nostalgic",
+    "tags": ["travel", "market", "stone"],
+    "note": "Morning light brought out the cobalt and amber tiles in the narrow alley.",
+    "source": {"type": "field-note", "context": "Lisbon trip"}
+  },
+  {
+    "title": "Signal Blueprint",
+    "mood": "alert",
+    "tags": ["science", "signal", "blueprint"],
+    "note": "Sketch of how the coastal beacon might lean toward whispering pulses.",
+    "source": {"type": "podcast", "context": "Hardcore History"}
+  }
+]
